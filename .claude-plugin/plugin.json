@@ -1,7 +1,7 @@
 {
   "name": "appdyno",
   "displayName": "appdyno",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "Test, drive and measure iOS and Android apps on simulators, emulators and real phones, from a Mac.",
   "author": {
     "name": "Fatih Çimen",
@@ -24,5 +24,6 @@
   ],
   "icon": "./icon.png",
   "documentationUrl": "https://github.com/fatihcimen/appdyno/blob/main/docs/README.md",
-  "supportUrl": "https://github.com/fatihcimen/appdyno/issues"
+  "supportUrl": "https://github.com/fatihcimen/appdyno/issues",
+  "privacyPolicyUrl": "https://github.com/fatihcimen/appdyno/blob/main/SECURITY.md#nothing-leaves-the-machine"
 }
