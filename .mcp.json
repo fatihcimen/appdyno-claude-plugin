@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "appdyno": {
+      "command": "npx",
+      "args": ["-y", "appdyno@1.4.1", "mcp"]
+    }
+  }
+}

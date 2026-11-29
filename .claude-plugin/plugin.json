@@ -1,0 +1,28 @@
+{
+  "name": "appdyno",
+  "displayName": "appdyno",
+  "version": "1.4.1",
+  "description": "Test, drive and measure iOS and Android apps on simulators, emulators and real phones, from a Mac.",
+  "author": {
+    "name": "Fatih Çimen",
+    "url": "https://github.com/fatihcimen"
+  },
+  "homepage": "https://appdyno.dev",
+  "repository": "https://github.com/fatihcimen/appdyno",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "ios",
+    "android",
+    "simulator",
+    "emulator",
+    "mobile-testing",
+    "mobile-automation",
+    "ui-testing",
+    "performance-testing",
+    "accessibility-testing"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://github.com/fatihcimen/appdyno/blob/main/docs/README.md",
+  "supportUrl": "https://github.com/fatihcimen/appdyno/issues"
+}

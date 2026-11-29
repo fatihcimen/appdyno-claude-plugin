@@ -1,0 +1,14 @@
+{
+  "name": "appdyno",
+  "description": "appdyno, the MCP server that tests, drives and measures iOS and Android apps, as a plugin.",
+  "owner": {
+    "name": "Fatih Çimen",
+    "url": "https://github.com/fatihcimen"
+  },
+  "plugins": [
+    {
+      "name": "appdyno",
+      "source": "./"
+    }
+  ]
+}
