@@ -21,7 +21,7 @@ claude plugin marketplace add fatihcimen/appdyno-claude-plugin
 claude plugin install appdyno@appdyno
 ```
 
-If you already added appdyno another way, with `appdyno install` or `claude mcp add`, take that entry out with `npx -y appdyno@1.4.2 install --remove` or `claude mcp remove appdyno`. Otherwise Claude Code starts two servers and lists every tool twice.
+If you already added appdyno another way, with `appdyno install` or `claude mcp add`, take that entry out with `npx -y appdyno@1.5.1 install --remove` or `claude mcp remove appdyno`. Otherwise Claude Code starts two servers and lists every tool twice.
 
 ## What you need
 
@@ -29,7 +29,7 @@ If you already added appdyno another way, with `appdyno install` or `claude mcp 
 - For an iOS simulator or an iPhone: Xcode, and iOS 17 or newer.
 - For an Android emulator or phone: `adb`, from Android Studio or Google's platform tools, and Android 8.0 (API 26) or newer.
 
-`npx -y appdyno@1.4.2 doctor` says what this Mac is missing. [Install](https://github.com/fatihcimen/appdyno#install) gets a phone ready.
+`npx -y appdyno@1.5.1 doctor` says what this Mac is missing. [Install](https://github.com/fatihcimen/appdyno#install) gets a phone ready.
 
 ## Try it
 
@@ -50,7 +50,7 @@ If Cowork or the desktop app says `spawn npx ENOENT`, the app cannot find Node: 
 
 ## What it runs, and what it fetches
 
-Claude starts `npx -y appdyno@1.4.2 mcp`. npx fetches that exact version of the `appdyno` package, MIT licensed, from the npm registry, and runs it. The server talks to Claude over stdio and opens no network listener.
+Claude starts `npx -y appdyno@1.5.1 mcp`. npx fetches that exact version of the `appdyno` package, MIT licensed, from the npm registry, and runs it. The server talks to Claude over stdio and opens no network listener.
 
 appdyno has no telemetry and sends nothing of yours anywhere unless you ask. Among what it fetches:
 
@@ -63,7 +63,7 @@ appdyno has no telemetry and sends nothing of yours anywhere unless you ask. Amo
 
 ## Versions
 
-This plugin runs appdyno 1.4.2. Each appdyno release moves the plugin to that version. `claude plugin update appdyno@appdyno` takes the newest.
+This plugin runs appdyno 1.5.1. Each appdyno release moves the plugin to that version. `claude plugin update appdyno@appdyno` takes the newest.
 
 ## Documentation and help
 

@@ -19,9 +19,9 @@ claude plugin marketplace add fatihcimen/appdyno-claude-plugin
 claude plugin install appdyno@appdyno
 ```
 
-appdyno'yu daha önce `appdyno install` ya da `claude mcp add` ile eklediyseniz o girişi `npx -y appdyno@1.4.2 install --remove` ya da `claude mcp remove appdyno` ile çıkarın; yoksa Claude Code iki sunucu başlatır ve her aracı iki kez listeler.
+appdyno'yu daha önce `appdyno install` ya da `claude mcp add` ile eklediyseniz o girişi `npx -y appdyno@1.5.1 install --remove` ya da `claude mcp remove appdyno` ile çıkarın; yoksa Claude Code iki sunucu başlatır ve her aracı iki kez listeler.
 
-Gerekenler: bir Mac ve Node 22 ya da üstü; iOS için Xcode ve iOS 17 ya da üstü; Android için `adb` ve Android 8.0 (API 26) ya da üstü. `npx -y appdyno@1.4.2 doctor` bu Mac'te neyin eksik olduğunu söyler.
+Gerekenler: bir Mac ve Node 22 ya da üstü; iOS için Xcode ve iOS 17 ya da üstü; Android için `adb` ve Android 8.0 (API 26) ya da üstü. `npx -y appdyno@1.5.1 doctor` bu Mac'te neyin eksik olduğunu söyler.
 
 ## Deneyin
 
@@ -29,6 +29,6 @@ Bir simulator ya da emulator başlatın veya bir telefon bağlayın ve şunları
 
 ## Nerede çalışır, ne indirir
 
-Sunucu yereldir: Claude Code'da ve bilgisayarınızda çalışan Cowork oturumlarında yüklenir; web'deki, masaüstü uygulamasındaki ve mobil uygulamalardaki sohbet bir eklentinin yerel sunucusunu başlatmaz. Claude `npx -y appdyno@1.4.2 mcp` çalıştırır: npx `appdyno` paketinin bu sürümünü npm'den indirir. appdyno'nun telemetrisi yoktur. İndirdiklerinden bazıları: bir simulator'ın yardımcısı, GitHub'daki sürüm sayfasından; Android izleri için Perfetto, Google'ın GitHub sürümünden; ikisi de sha256 ile doğrulanır. `adb`, emulator ve bundletool yalnızca siz evet dedikten sonra gelir. Ayrıntılar: [Makineden hiçbir şey çıkmaz](https://github.com/fatihcimen/appdyno/blob/main/SECURITY.tr.md#makineden-hiçbir-şey-çıkmaz).
+Sunucu yereldir: Claude Code'da ve bilgisayarınızda çalışan Cowork oturumlarında yüklenir; web'deki, masaüstü uygulamasındaki ve mobil uygulamalardaki sohbet bir eklentinin yerel sunucusunu başlatmaz. Claude `npx -y appdyno@1.5.1 mcp` çalıştırır: npx `appdyno` paketinin bu sürümünü npm'den indirir. appdyno'nun telemetrisi yoktur. İndirdiklerinden bazıları: bir simulator'ın yardımcısı, GitHub'daki sürüm sayfasından; Android izleri için Perfetto, Google'ın GitHub sürümünden; ikisi de sha256 ile doğrulanır. `adb`, emulator ve bundletool yalnızca siz evet dedikten sonra gelir. Ayrıntılar: [Makineden hiçbir şey çıkmaz](https://github.com/fatihcimen/appdyno/blob/main/SECURITY.tr.md#makineden-hiçbir-şey-çıkmaz).
 
-Bu eklenti appdyno 1.4.2'yi çalıştırır; her appdyno sürümüyle o sürüme geçer. Belgeler: [appdyno'nun belgeleri](https://github.com/fatihcimen/appdyno/blob/main/docs/README.tr.md). Lisans: MIT, bkz. [LICENSE](LICENSE).
+Bu eklenti appdyno 1.5.1'i çalıştırır; her appdyno sürümüyle o sürüme geçer. Belgeler: [appdyno'nun belgeleri](https://github.com/fatihcimen/appdyno/blob/main/docs/README.tr.md). Lisans: MIT, bkz. [LICENSE](LICENSE).
