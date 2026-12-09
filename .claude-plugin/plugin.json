@@ -1,7 +1,7 @@
 {
   "name": "appdyno",
   "displayName": "appdyno",
-  "version": "1.5.3",
+  "version": "1.5.4",
   "description": "Test, drive and measure iOS and Android apps on simulators, emulators and real phones, from a Mac.",
   "author": {
     "name": "Fatih Çimen",
